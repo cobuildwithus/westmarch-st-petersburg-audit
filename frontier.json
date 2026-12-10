@@ -1,0 +1,12 @@
+{
+  "slug": "st-petersburg-audit",
+  "nodeId": "st-petersburg-audit",
+  "title": "St. Petersburg spending audit",
+  "shortLabel": "St. Petersburg audit",
+  "question": "Where does St. Petersburg's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-st-petersburg-audit",
+  "benchmarkToolsSha": null
+}
